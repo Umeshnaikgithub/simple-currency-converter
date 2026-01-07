@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Currency Converter</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+</head>
+<body>
+
+<div class="container">
+    <h2>Smart Currency Converter</h2>
+
+    <input type="number" id="amount" placeholder="Enter amount">
+
+    <div class="currency-row">
+        <div class="currency-box">
+            <img id="fromFlag">
+            <select id="fromCurrency"></select>
+        </div>
+
+        <button id="swap">⇄</button>
+
+        <div class="currency-box">
+            <img id="toFlag">
+            <select id="toCurrency"></select>
+        </div>
+    </div>
+
+    <button class="convert-btn" onclick="convertCurrency()">Convert</button>
+
+    <p id="result"></p>
+</div>
+
+<script src="APP.JS"></script>
+</body>
+</html>
